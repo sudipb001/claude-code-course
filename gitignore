@@ -1,0 +1,89 @@
+# ============================================
+# Claude Code Course - .gitignore
+# ============================================
+
+# ---------- Operating System ----------
+.DS_Store
+.DS_Store?
+Thumbs.db
+Desktop.ini
+
+# ---------- Editors / IDEs ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Keep shared VS Code settings only if needed
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ---------- Claude Code ----------
+# Local Claude Code settings and machine-specific data
+.claude/settings.local.json
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ---------- Node.js ----------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build / coverage output
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+.output/
+
+# ---------- Environment / Secrets ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Logs / Temporary Files ----------
+*.log
+logs/
+tmp/
+temp/
+
+# ---------- Generated / Local Files ----------
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# ---------- OS / Local Data ----------
+*.local
+
+# ---------- Course Practice Output ----------
+# Uncomment these if the course generates local practice files
+# practice-output/
+# screenshots/
